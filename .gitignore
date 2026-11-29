@@ -27,4 +27,4 @@ override.tf.json
 # Editor / OS
 .vscode/
 .DS_Store
-Thumbs.db
+Thumbs.db"terraform-state-*.json" 
